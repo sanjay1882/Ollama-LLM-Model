@@ -1,0 +1,12 @@
+install ollama
+install dependencies
+
+
+#set venv (optional)
+    python -m venv venv
+
+
+#ollama model dl
+    ollama pull llama3.2
+    ollama pull mxbai-embed-large
+    ollama list
